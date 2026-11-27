@@ -1,0 +1,6 @@
+{
+  "name": "아카이브 포토북",
+  "description": "여러 장의 사진으로 한 쪽에 한 장씩 감상하는 포토 앨범을 만들고, 제목과 설명을 기록해 PDF로 저장하는 웹 스튜디오입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
